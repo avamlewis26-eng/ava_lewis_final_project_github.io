@@ -1,0 +1,267 @@
+<!DOCTYPE HTML>
+<!--
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<!-- ★ CHANGED: real page title (shows on the browser tab) -->
+		<title>Ava Lewis | Data Science Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<!-- ★ NEW: styles for the headshot and the "More Info" dropdowns -->
+		<style>
+			/* ★ NEW: banner image at the top of the intro */
+			#intro .banner {
+				display: block;
+				width: 100%;
+				max-width: 1100px;
+				height: 450px;            /* change this to make the banner taller or shorter */
+				object-fit: cover;        /* fills the box without stretching */
+				margin: 0 auto 2.5rem auto;
+				border-radius: 6px;
+			}
+			/* ★ NEW: smaller name so it fits on screen */
+			#intro h1 {
+				font-size: clamp(3rem, 9vw, 6.5rem);
+				line-height: 1.05;
+			}
+			#intro .tagline strong { color: #ffffff; }
+
+			/* ★ NEW: full headshot above About Me (no circle, no cropping) */
+			.post.featured .headshot-full {
+				display: block;
+				width: 100%;
+				max-width: 900px;         /* change this to make the photo bigger or smaller */
+				height: auto;             /* keeps the whole photo, no cropping */
+				margin: 0 auto 3rem auto;
+				border-radius: 6px;
+			}
+
+			/* "More Info" button that opens a project blurb */
+			details.more-info { text-align: center; margin-bottom: 1rem; }
+			details.more-info summary {
+				display: inline-block;
+				list-style: none;
+				cursor: pointer;
+			}
+			details.more-info summary::-webkit-details-marker { display: none; }
+			details.more-info .less { display: none; }
+			details.more-info[open] .more { display: none; }
+			details.more-info[open] .less { display: inline; }
+			details.more-info .blurb {
+				text-align: left;
+				margin-top: 1.5rem;
+				padding: 1.25rem 1.5rem;
+				border-left: 4px solid #18bfef;
+				background: #f5f7f9;
+			}
+			details.more-info .blurb p { margin: 0 0 0.75rem 0; }
+
+			/* Images are clickable links, so give them a small hover effect */
+			.posts .image.fit img { transition: transform 0.2s ease, opacity 0.2s ease; }
+			.posts .image.fit:hover img { transform: scale(1.02); opacity: 0.9; }
+		</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper" class="fade-in">
+
+				<!-- Intro -->
+				<!-- ★ CHANGED: cleaned up the intro, fixed the headshot path, removed the template credit text -->
+					<div id="intro">
+						<!-- ★ NEW: banner image. Save your banner picture in the images folder as banner.jpg -->
+						<img class="banner" src="images/banner.jpg" alt="Portfolio banner" />
+						<h1>Ava Lewis</h1>
+						<p class="tagline">
+							<strong>Psychology Major</strong> &middot; <strong>Data Science Minor</strong> &middot; <strong>Howard University</strong><br />
+							Introduction to Data Science Portfolio
+						</p>
+						<ul class="actions">
+							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
+						</ul>
+					</div>
+
+				<!-- Header -->
+					<header id="header">
+						<a href="index.html" class="logo">Ava Lewis</a>
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li class="active"><a href="index.html">Portfolio</a></li>
+						</ul>
+						<ul class="icons">
+							<li><a href="https://www.linkedin.com/in/ava-lewis-a78b19403/" target="_blank" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/avamlewis26-eng?tab=repositories" target="_blank" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- About Me -->
+						<!-- ★ CHANGED: fixed the stray ">" and missing <p>, added bold keywords, removed the broken image link -->
+							<article class="post featured">
+								<!-- ★ NEW: full headshot above About Me -->
+								<img class="headshot-full" src="images/headshot_link.png" alt="Headshot of Ava Lewis" />
+								<header class="major">
+									<h2>About Me</h2>
+									<p>
+										<strong>Ava Lewis</strong> is a <strong>freshman Psychology major</strong> and <strong>Data Science minor</strong>
+										at <strong>Howard University</strong>, from Clifton, New Jersey. She is a member of the
+										<strong>4th cohort of the Humanities and Social Science Scholars Program</strong>, with research
+										interests in <strong>Black adolescent psychology</strong> and <strong>generative AI</strong>.
+									</p>
+								</header>
+								<ul class="actions special">
+									<li><a href="https://www.linkedin.com/in/ava-lewis-a78b19403/" target="_blank" class="button large">Connect on LinkedIn</a></li>
+								</ul>
+							</article>
+
+						<!-- ★ Posts: Group Project 1, Group Project 2, Final Project -->
+							<section class="posts">
+
+								<!-- ★ GROUP PROJECT 1 -->
+								<article>
+									<header>
+										<h2><a href="https://github.com/avamlewis26-eng/Group_Project_1.github.io" target="_blank">Group Project 1</a></h2>
+									</header>
+									<a href="https://github.com/avamlewis26-eng/Group_Project_1.github.io" target="_blank" class="image fit">
+										<img src="images/GP%20%231.png" alt="Group Project 1 preview" />
+									</a>
+									<details class="more-info">
+										<summary class="button"><span class="more">More Info</span><span class="less">Show Less</span></summary>
+										<div class="blurb">
+											<p><strong>IMDb Top 250 Movies: Data Exploration and Wrangling</strong></p>
+											<p><strong>About:</strong> A group project exploring what makes the highest-rated movies on IMDb stand out, using the IMDb Top 250 Movies dataset from Kaggle (250 films, 27 variables including rating, votes, budget, gross, genre, and content rating).</p>
+											<p><strong>What it consists of:</strong> Checking the data's structure and quality, identifying empty and constant columns, handling missing Metascores and budgets, and creating new columns such as decade, genre count, and gross-to-budget ratio. We filtered for groups like elite films (8.8+ rating) and billion-dollar blockbusters, then compared averages by genre, decade, and content rating.</p>
+											<p><strong>Key findings:</strong> Ratings are tightly clustered (8.0 to 9.3), so popularity and box office differ more than quality. Many non-U.S. budgets were recorded in local currencies, which makes budget comparisons unreliable without cleanup. <em>Rocky</em> had the highest return, earning about 122 times its budget.</p>
+										</div>
+									</details>
+								</article>
+
+								<!-- ★ GROUP PROJECT 2 -->
+								<article>
+									<header>
+										<h2><a href="https://github.com/avamlewis26-eng/Group_Project_Part_2.github.io" target="_blank">Group Project 2</a></h2>
+									</header>
+									<a href="https://github.com/avamlewis26-eng/Group_Project_Part_2.github.io" target="_blank" class="image fit">
+										<img src="images/group%20project%202.png" alt="Group Project 2 preview" />
+									</a>
+									<details class="more-info">
+										<summary class="button"><span class="more">More Info</span><span class="less">Show Less</span></summary>
+										<div class="blurb">
+											<p><strong>IMDb Top 250 Movies: Data Visualization</strong></p>
+											<p><strong>About:</strong> The second part of our IMDb Top 250 project, turning the cleaned data into visualizations to explore how budget, box office, popularity, and ratings relate.</p>
+											<p><strong>What it consists of:</strong> A histogram of worldwide gross, a bar chart of average budget by content rating, a line plot of revenue-to-budget ratio by decade, a budget vs. rating scatter plot, a pair plot of rating, votes, gross, and runtime, and a correlation heatmap.</p>
+											<p><strong>Key findings:</strong> Budget does not predict rating (correlation about 0.05), so a highly rated film does not need a big budget. PG-13 films cost and earn the most on average, and the 1970s had the strongest return on budget, led by <em>Rocky</em> and <em>Jaws</em>. More popular films tend to be rated higher, while critics and audiences often disagree.</p>
+										</div>
+									</details>
+								</article>
+
+								<!-- ★ FINAL PROJECT -->
+								<article>
+									<header>
+										<h2><a href="https://github.com/avamlewis26-eng/ava_lewis_final_earthquakes.io" target="_blank">Final Project:<br />Beneath the Surface</a></h2>
+									</header>
+									<a href="https://github.com/avamlewis26-eng/ava_lewis_final_earthquakes.io" target="_blank" class="image fit">
+										<img src="images/Beneath%20the%20Surface_%20Earthquake%20Study.png" alt="Beneath the Surface: Earthquake Study" />
+									</a>
+									<details class="more-info">
+										<summary class="button"><span class="more">More Info</span><span class="less">Show Less</span></summary>
+										<div class="blurb">
+											<p><strong>Beneath the Surface: Magnitude, Depth, and Location in Recent Earthquakes</strong></p>
+											<p><strong>About:</strong> An individual project analyzing one month of the USGS &ldquo;All Earthquakes, Past 30 Days&rdquo; feed to explore where earthquakes happen, how strong they usually are, and how deep they occur.</p>
+											<p><strong>What it consists of:</strong> Cleaning 9,692 recorded events down to <strong>9,386 earthquakes</strong> with pandas, exploratory analysis, five research questions, and seven visualizations, including a highlighted bar chart, a multivariate heatmap, and two interactive Plotly charts. It also includes a written report and presentation slides.</p>
+											<p><strong>Key findings:</strong> <strong>80%</strong> of earthquakes were too small to feel, and <strong>65%</strong> were recorded in Alaska and California. Strong earthquakes (4.5+), however, were led by <strong>Indonesia</strong> and other Ring of Fire regions, showing that where sensors are located shapes what the data shows.</p>
+											<p><a href="https://github.com/avamlewis26-eng/ava_lewis_final_earthquakes.io" target="_blank">View all project files</a></p>
+										</div>
+									</details>
+								</article>
+							</section>
+
+					</div>
+					<!-- ★ CHANGED: deleted leftover </ul></article></section> tags that were breaking the layout -->
+
+				<!-- Footer -->
+					<footer id="footer">
+						<section>
+							<form method="post" action="#">
+								<div class="fields">
+									<div class="field">
+										<label for="name">Name</label>
+										<input type="text" name="name" id="name" />
+									</div>
+									<div class="field">
+										<label for="email">Email</label>
+										<input type="text" name="email" id="email" />
+									</div>
+									<div class="field">
+										<label for="message">Message</label>
+										<textarea name="message" id="message" rows="3"></textarea>
+									</div>
+								</div>
+								<ul class="actions">
+									<li><input type="submit" value="Send Message" /></li>
+								</ul>
+							</form>
+						</section>
+						<section class="split contact">
+							<!-- ★ CHANGED: home address and phone hidden because this site is public.
+							     To show them again, delete the comment markers around this block.
+							<section class="alt">
+								<h3>Address</h3>
+								<p>14 Chaytor Street<br />
+								Clifton, NJ 07013</p>
+							</section>
+							<section>
+								<h3>Phone</h3>
+								<p><a href="#">(973) 905-2599</a></p>
+							</section>
+							-->
+							<section class="alt">
+								<h3>School</h3>
+								<p>Howard University<br />
+								Washington, DC</p>
+							</section>
+							<section>
+								<h3>Email</h3>
+								<!-- ★ CHANGED: clicking the email now opens a new message -->
+								<p><a href="mailto:ava.lewis1@bison.howard.edu">ava.lewis1@bison.howard.edu</a></p>
+							</section>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="https://www.linkedin.com/in/ava-lewis-a78b19403/" target="_blank" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/avamlewis26-eng?tab=repositories" target="_blank" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
+
+				<!-- Copyright -->
+				<!-- ★ CHANGED: your name instead of "Untitled" -->
+					<div id="copyright">
+						<ul><li>&copy; 2026 Ava Lewis</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
